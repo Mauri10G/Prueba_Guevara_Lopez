@@ -1,4 +1,6 @@
-﻿namespace Guevara_LopezC.Core;
+﻿using Guevara_LopezC.Core.Enums;
+
+namespace Guevara_LopezC.Core.Entities;
 
 public class Appointment
 {

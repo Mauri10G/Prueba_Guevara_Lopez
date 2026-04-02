@@ -3,16 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\oguev\\OneDrive\\Documentos\\Patrones de Software\\Guevara_LopezPrueba\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7A2A712F-EDE6-41DD-9AE8-EC532AFE55D9}|Guevara_LopezC\\Guevara_LopezC.csproj|c:\\users\\oguev\\onedrive\\documentos\\patrones de software\\guevara_lopezprueba\\guevara_lopezc\\appointmentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7A2A712F-EDE6-41DD-9AE8-EC532AFE55D9}|Guevara_LopezC\\Guevara_LopezC.csproj|solutionrelative:guevara_lopezc\\appointmentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7A2A712F-EDE6-41DD-9AE8-EC532AFE55D9}|Guevara_LopezC\\Guevara_LopezC.csproj|c:\\users\\oguev\\onedrive\\documentos\\patrones de software\\guevara_lopezprueba\\guevara_lopezc\\core\\appointement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7A2A712F-EDE6-41DD-9AE8-EC532AFE55D9}|Guevara_LopezC\\Guevara_LopezC.csproj|solutionrelative:guevara_lopezc\\core\\appointement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{7A2A712F-EDE6-41DD-9AE8-EC532AFE55D9}|Guevara_LopezC\\Guevara_LopezC.csproj|c:\\users\\oguev\\onedrive\\documentos\\patrones de software\\guevara_lopezprueba\\guevara_lopezc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7A2A712F-EDE6-41DD-9AE8-EC532AFE55D9}|Guevara_LopezC\\Guevara_LopezC.csproj|solutionrelative:guevara_lopezc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2A712F-EDE6-41DD-9AE8-EC532AFE55D9}|Guevara_LopezC\\Guevara_LopezC.csproj|c:\\users\\oguev\\onedrive\\documentos\\patrones de software\\guevara_lopezprueba\\guevara_lopezc\\core\\valueobjects\\email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A2A712F-EDE6-41DD-9AE8-EC532AFE55D9}|Guevara_LopezC\\Guevara_LopezC.csproj|solutionrelative:guevara_lopezc\\core\\valueobjects\\email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2A712F-EDE6-41DD-9AE8-EC532AFE55D9}|Guevara_LopezC\\Guevara_LopezC.csproj|c:\\users\\oguev\\onedrive\\documentos\\patrones de software\\guevara_lopezprueba\\guevara_lopezc\\core\\entities\\appointement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A2A712F-EDE6-41DD-9AE8-EC532AFE55D9}|Guevara_LopezC\\Guevara_LopezC.csproj|solutionrelative:guevara_lopezc\\core\\entities\\appointement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2A712F-EDE6-41DD-9AE8-EC532AFE55D9}|Guevara_LopezC\\Guevara_LopezC.csproj|c:\\users\\oguev\\onedrive\\documentos\\patrones de software\\guevara_lopezprueba\\guevara_lopezc\\core\\exeptions\\businessruleexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A2A712F-EDE6-41DD-9AE8-EC532AFE55D9}|Guevara_LopezC\\Guevara_LopezC.csproj|solutionrelative:guevara_lopezc\\core\\exeptions\\businessruleexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2A712F-EDE6-41DD-9AE8-EC532AFE55D9}|Guevara_LopezC\\Guevara_LopezC.csproj|c:\\users\\oguev\\onedrive\\documentos\\patrones de software\\guevara_lopezprueba\\guevara_lopezc\\core\\enums\\appointmentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A2A712F-EDE6-41DD-9AE8-EC532AFE55D9}|Guevara_LopezC\\Guevara_LopezC.csproj|solutionrelative:guevara_lopezc\\core\\enums\\appointmentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,21 +30,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 5,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "AppointmentStatus.cs",
-              "DocumentMoniker": "C:\\Users\\oguev\\OneDrive\\Documentos\\Patrones de Software\\Guevara_LopezPrueba\\Guevara_LopezC\\AppointmentStatus.cs",
-              "RelativeDocumentMoniker": "Guevara_LopezC\\AppointmentStatus.cs",
-              "ToolTip": "C:\\Users\\oguev\\OneDrive\\Documentos\\Patrones de Software\\Guevara_LopezPrueba\\Guevara_LopezC\\AppointmentStatus.cs",
-              "RelativeToolTip": "Guevara_LopezC\\AppointmentStatus.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-02T14:10:11.091Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
@@ -44,19 +39,58 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Email.cs",
+              "DocumentMoniker": "C:\\Users\\oguev\\OneDrive\\Documentos\\Patrones de Software\\Guevara_LopezPrueba\\Guevara_LopezC\\Core\\ValueObjects\\Email.cs",
+              "RelativeDocumentMoniker": "Guevara_LopezC\\Core\\ValueObjects\\Email.cs",
+              "ToolTip": "C:\\Users\\oguev\\OneDrive\\Documentos\\Patrones de Software\\Guevara_LopezPrueba\\Guevara_LopezC\\Core\\ValueObjects\\Email.cs",
+              "RelativeToolTip": "Guevara_LopezC\\Core\\ValueObjects\\Email.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T14:25:46.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BusinessRuleException.cs",
+              "DocumentMoniker": "C:\\Users\\oguev\\OneDrive\\Documentos\\Patrones de Software\\Guevara_LopezPrueba\\Guevara_LopezC\\Core\\Exeptions\\BusinessRuleException.cs",
+              "RelativeDocumentMoniker": "Guevara_LopezC\\Core\\Exeptions\\BusinessRuleException.cs",
+              "ToolTip": "C:\\Users\\oguev\\OneDrive\\Documentos\\Patrones de Software\\Guevara_LopezPrueba\\Guevara_LopezC\\Core\\Exeptions\\BusinessRuleException.cs",
+              "RelativeToolTip": "Guevara_LopezC\\Core\\Exeptions\\BusinessRuleException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T14:20:29.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppointmentStatus.cs",
+              "DocumentMoniker": "C:\\Users\\oguev\\OneDrive\\Documentos\\Patrones de Software\\Guevara_LopezPrueba\\Guevara_LopezC\\Core\\Enums\\AppointmentStatus.cs",
+              "RelativeDocumentMoniker": "Guevara_LopezC\\Core\\Enums\\AppointmentStatus.cs",
+              "ToolTip": "C:\\Users\\oguev\\OneDrive\\Documentos\\Patrones de Software\\Guevara_LopezPrueba\\Guevara_LopezC\\Core\\Enums\\AppointmentStatus.cs",
+              "RelativeToolTip": "Guevara_LopezC\\Core\\Enums\\AppointmentStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T14:10:11.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Appointement.cs",
-              "DocumentMoniker": "C:\\Users\\oguev\\OneDrive\\Documentos\\Patrones de Software\\Guevara_LopezPrueba\\Guevara_LopezC\\Core\\Appointement.cs",
-              "RelativeDocumentMoniker": "Guevara_LopezC\\Core\\Appointement.cs",
-              "ToolTip": "C:\\Users\\oguev\\OneDrive\\Documentos\\Patrones de Software\\Guevara_LopezPrueba\\Guevara_LopezC\\Core\\Appointement.cs",
-              "RelativeToolTip": "Guevara_LopezC\\Core\\Appointement.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAyAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\oguev\\OneDrive\\Documentos\\Patrones de Software\\Guevara_LopezPrueba\\Guevara_LopezC\\Core\\Entities\\Appointement.cs",
+              "RelativeDocumentMoniker": "Guevara_LopezC\\Core\\Entities\\Appointement.cs",
+              "ToolTip": "C:\\Users\\oguev\\OneDrive\\Documentos\\Patrones de Software\\Guevara_LopezPrueba\\Guevara_LopezC\\Core\\Entities\\Appointement.cs",
+              "RelativeToolTip": "Guevara_LopezC\\Core\\Entities\\Appointement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-02T14:08:38.12Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\oguev\\OneDrive\\Documentos\\Patrones de Software\\Guevara_LopezPrueba\\Guevara_LopezC\\Program.cs",
               "RelativeDocumentMoniker": "Guevara_LopezC\\Program.cs",

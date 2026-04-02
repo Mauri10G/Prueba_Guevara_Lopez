@@ -1,4 +1,4 @@
-﻿namespace Guevara_LopezC;
+﻿namespace Guevara_LopezC.Core.Enums;
 
 public enum AppointmentStatus
 {

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Guevara_LopezC")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+92dbe7a06fcbbac2c14dde0836fb010e9048648d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9aef955d5111a29029dfab8d0fdb451b8983f956")]
 [assembly: System.Reflection.AssemblyProductAttribute("Guevara_LopezC")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Guevara_LopezC")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
