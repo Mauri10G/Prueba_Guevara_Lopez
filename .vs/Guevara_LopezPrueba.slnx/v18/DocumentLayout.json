@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\oguev\\OneDrive\\Documentos\\Patrones de Software\\Guevara_LopezPrueba\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5F9B2A89-180F-41ED-9A3A-AF0765297114}|Guevara_Lopez\\Guevara_Lopez.csproj|c:\\users\\oguev\\onedrive\\documentos\\patrones de software\\guevara_lopezprueba\\guevara_lopez\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5F9B2A89-180F-41ED-9A3A-AF0765297114}|Guevara_Lopez\\Guevara_Lopez.csproj|solutionrelative:guevara_lopez\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7A2A712F-EDE6-41DD-9AE8-EC532AFE55D9}|Guevara_LopezC\\Guevara_LopezC.csproj|c:\\users\\oguev\\onedrive\\documentos\\patrones de software\\guevara_lopezprueba\\guevara_lopezc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A2A712F-EDE6-41DD-9AE8-EC532AFE55D9}|Guevara_LopezC\\Guevara_LopezC.csproj|solutionrelative:guevara_lopezc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -23,14 +23,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Class1.cs",
-              "DocumentMoniker": "C:\\Users\\oguev\\OneDrive\\Documentos\\Patrones de Software\\Guevara_LopezPrueba\\Guevara_Lopez\\Class1.cs",
-              "RelativeDocumentMoniker": "Guevara_Lopez\\Class1.cs",
-              "ToolTip": "C:\\Users\\oguev\\OneDrive\\Documentos\\Patrones de Software\\Guevara_LopezPrueba\\Guevara_Lopez\\Class1.cs",
-              "RelativeToolTip": "Guevara_Lopez\\Class1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\oguev\\OneDrive\\Documentos\\Patrones de Software\\Guevara_LopezPrueba\\Guevara_LopezC\\Program.cs",
+              "RelativeDocumentMoniker": "Guevara_LopezC\\Program.cs",
+              "ToolTip": "C:\\Users\\oguev\\OneDrive\\Documentos\\Patrones de Software\\Guevara_LopezPrueba\\Guevara_LopezC\\Program.cs",
+              "RelativeToolTip": "Guevara_LopezC\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-02T13:46:10.188Z",
+              "WhenOpened": "2026-04-02T13:53:35.275Z",
               "EditorCaption": ""
             }
           ]
